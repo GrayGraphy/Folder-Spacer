@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04FA7C872EDEFCC60004BC21 /* Quartz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 04FA7C862EDEFCC60004BC21 /* Quartz.framework */; };
+		04FA7C932EDEFCC60004BC21 /* FolderPreviewExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 04FA7C842EDEFCC60004BC21 /* FolderPreviewExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		04FA7C632EDEFBD00004BC21 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,12 +26,35 @@
 			remoteGlobalIDString = 04FA7C512EDEFBCF0004BC21;
 			remoteInfo = Folder_Spacer;
 		};
+		04FA7C912EDEFCC60004BC21 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04FA7C4A2EDEFBCF0004BC21 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 04FA7C832EDEFCC60004BC21;
+			remoteInfo = FolderPreviewExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		04FA7C982EDEFCC60004BC21 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				04FA7C932EDEFCC60004BC21 /* FolderPreviewExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		04FA7C522EDEFBCF0004BC21 /* Folder_Spacer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Folder_Spacer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		04FA7C622EDEFBD00004BC21 /* Folder_SpacerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Folder_SpacerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		04FA7C6C2EDEFBD00004BC21 /* Folder_SpacerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Folder_SpacerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		04FA7C842EDEFCC60004BC21 /* FolderPreviewExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FolderPreviewExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		04FA7C862EDEFCC60004BC21 /* Quartz.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Quartz.framework; path = System/Library/Frameworks/Quartz.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -37,6 +65,20 @@
 			);
 			target = 04FA7C512EDEFBCF0004BC21 /* Folder_Spacer */;
 		};
+		04FA7C972EDEFCC60004BC21 /* Exceptions for "FolderPreviewExtension" folder in "FolderPreviewExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 04FA7C832EDEFCC60004BC21 /* FolderPreviewExtension */;
+		};
+		04FA7CAE2EDF05D90004BC21 /* Exceptions for "Folder_Spacer" folder in "FolderPreviewExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AppSettings.swift,
+			);
+			target = 04FA7C832EDEFCC60004BC21 /* FolderPreviewExtension */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +86,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				04FA7C742EDEFBD00004BC21 /* Exceptions for "Folder_Spacer" folder in "Folder_Spacer" target */,
+				04FA7CAE2EDF05D90004BC21 /* Exceptions for "Folder_Spacer" folder in "FolderPreviewExtension" target */,
 			);
 			path = Folder_Spacer;
 			sourceTree = "<group>";
@@ -56,6 +99,14 @@
 		04FA7C6F2EDEFBD00004BC21 /* Folder_SpacerUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Folder_SpacerUITests;
+			sourceTree = "<group>";
+		};
+		04FA7C882EDEFCC60004BC21 /* FolderPreviewExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				04FA7C972EDEFCC60004BC21 /* Exceptions for "FolderPreviewExtension" folder in "FolderPreviewExtension" target */,
+			);
+			path = FolderPreviewExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -82,6 +133,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		04FA7C812EDEFCC60004BC21 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04FA7C872EDEFCC60004BC21 /* Quartz.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -91,6 +150,8 @@
 				04FA7C542EDEFBCF0004BC21 /* Folder_Spacer */,
 				04FA7C652EDEFBD00004BC21 /* Folder_SpacerTests */,
 				04FA7C6F2EDEFBD00004BC21 /* Folder_SpacerUITests */,
+				04FA7C882EDEFCC60004BC21 /* FolderPreviewExtension */,
+				04FA7C852EDEFCC60004BC21 /* Frameworks */,
 				04FA7C532EDEFBCF0004BC21 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -101,8 +162,17 @@
 				04FA7C522EDEFBCF0004BC21 /* Folder_Spacer.app */,
 				04FA7C622EDEFBD00004BC21 /* Folder_SpacerTests.xctest */,
 				04FA7C6C2EDEFBD00004BC21 /* Folder_SpacerUITests.xctest */,
+				04FA7C842EDEFCC60004BC21 /* FolderPreviewExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		04FA7C852EDEFCC60004BC21 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				04FA7C862EDEFCC60004BC21 /* Quartz.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -115,10 +185,12 @@
 				04FA7C4E2EDEFBCF0004BC21 /* Sources */,
 				04FA7C4F2EDEFBCF0004BC21 /* Frameworks */,
 				04FA7C502EDEFBCF0004BC21 /* Resources */,
+				04FA7C982EDEFCC60004BC21 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				04FA7C922EDEFCC60004BC21 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				04FA7C542EDEFBCF0004BC21 /* Folder_Spacer */,
@@ -176,6 +248,28 @@
 			productReference = 04FA7C6C2EDEFBD00004BC21 /* Folder_SpacerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		04FA7C832EDEFCC60004BC21 /* FolderPreviewExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04FA7C942EDEFCC60004BC21 /* Build configuration list for PBXNativeTarget "FolderPreviewExtension" */;
+			buildPhases = (
+				04FA7C802EDEFCC60004BC21 /* Sources */,
+				04FA7C812EDEFCC60004BC21 /* Frameworks */,
+				04FA7C822EDEFCC60004BC21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				04FA7C882EDEFCC60004BC21 /* FolderPreviewExtension */,
+			);
+			name = FolderPreviewExtension;
+			packageProductDependencies = (
+			);
+			productName = FolderPreviewExtension;
+			productReference = 04FA7C842EDEFCC60004BC21 /* FolderPreviewExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -197,6 +291,9 @@
 						CreatedOnToolsVersion = 26.1.1;
 						TestTargetID = 04FA7C512EDEFBCF0004BC21;
 					};
+					04FA7C832EDEFCC60004BC21 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
 				};
 			};
 			buildConfigurationList = 04FA7C4D2EDEFBCF0004BC21 /* Build configuration list for PBXProject "Folder_Spacer" */;
@@ -216,6 +313,7 @@
 				04FA7C512EDEFBCF0004BC21 /* Folder_Spacer */,
 				04FA7C612EDEFBD00004BC21 /* Folder_SpacerTests */,
 				04FA7C6B2EDEFBD00004BC21 /* Folder_SpacerUITests */,
+				04FA7C832EDEFCC60004BC21 /* FolderPreviewExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -236,6 +334,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		04FA7C6A2EDEFBD00004BC21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		04FA7C822EDEFCC60004BC21 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -266,6 +371,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		04FA7C802EDEFCC60004BC21 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -279,6 +391,11 @@
 			target = 04FA7C512EDEFBCF0004BC21 /* Folder_Spacer */;
 			targetProxy = 04FA7C6D2EDEFBD00004BC21 /* PBXContainerItemProxy */;
 		};
+		04FA7C922EDEFCC60004BC21 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 04FA7C832EDEFCC60004BC21 /* FolderPreviewExtension */;
+			targetProxy = 04FA7C912EDEFCC60004BC21 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
@@ -287,8 +404,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Folder_Spacer/Folder_Spacer.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 20251204;
 				DEVELOPMENT_TEAM = G82G4TSJ8P;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -308,11 +426,11 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphonesimulator*]" = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-Spacer";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -325,7 +443,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 1.0;
 			};
 			name = Debug;
 		};
@@ -334,8 +452,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Folder_Spacer/Folder_Spacer.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 20251204;
 				DEVELOPMENT_TEAM = G82G4TSJ8P;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -355,11 +474,11 @@
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UISupportsDocumentBrowser[sdk=iphonesimulator*]" = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
-				MARKETING_VERSION = 1.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.5;
 				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-Spacer";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -372,7 +491,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 1.0;
 			};
 			name = Release;
 		};
@@ -500,8 +619,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G82G4TSJ8P;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-SpacerTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -514,7 +633,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Folder_Spacer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Folder_Spacer";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 1.0;
 			};
 			name = Debug;
 		};
@@ -526,8 +645,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G82G4TSJ8P;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-SpacerTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -540,7 +659,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Folder_Spacer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Folder_Spacer";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 1.0;
 			};
 			name = Release;
 		};
@@ -551,8 +670,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G82G4TSJ8P;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-SpacerUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -565,7 +684,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				TEST_TARGET_NAME = Folder_Spacer;
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 1.0;
 			};
 			name = Debug;
 		};
@@ -576,8 +695,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G82G4TSJ8P;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-SpacerUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -590,7 +709,75 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
 				TEST_TARGET_NAME = Folder_Spacer;
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Release;
+		};
+		04FA7C952EDEFCC60004BC21 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FolderPreviewExtension/FolderPreviewExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 20251204;
+				DEVELOPMENT_TEAM = G82G4TSJ8P;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FolderPreviewExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FolderPreviewExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-Spacer.FolderPreviewExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		04FA7C962EDEFCC60004BC21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FolderPreviewExtension/FolderPreviewExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 20251204;
+				DEVELOPMENT_TEAM = G82G4TSJ8P;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FolderPreviewExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FolderPreviewExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = "RAW.Folder-Spacer.FolderPreviewExtension";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -629,6 +816,15 @@
 			buildConfigurations = (
 				04FA7C7E2EDEFBD00004BC21 /* Debug */,
 				04FA7C7F2EDEFBD00004BC21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04FA7C942EDEFCC60004BC21 /* Build configuration list for PBXNativeTarget "FolderPreviewExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04FA7C952EDEFCC60004BC21 /* Debug */,
+				04FA7C962EDEFCC60004BC21 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
